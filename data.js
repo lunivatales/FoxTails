@@ -149,59 +149,45 @@ const newsData = [
 const galleryData = [
   {
     id: 'art1',
-    title: 'Лиса в лесу',
-    description: 'Акварель, 2024',
-    image: 'assets/gallery/fox-forest.jpg',
+    title: 'Лиса — главный персонаж',
+    description: 'Постер героини: Лиса с разноцветными крыльями и хвостом',
+    image: 'assets/art-lisa.png',
     category: 'characters'
   },
   {
     id: 'art2',
-    title: 'Заяц читает книгу',
-    description: 'Цифровой рисунок',
-    image: 'assets/gallery/hare-reading.jpg',
+    title: 'Все вместе',
+    description: 'Пять вариантов лица Лисы в цветных панелях',
+    image: 'assets/art-friends.png',
     category: 'characters'
   },
   {
     id: 'art3',
-    title: 'Ночной пикник',
-    description: 'Сцена из 2 сезона',
-    image: 'assets/gallery/night-picnic.jpg',
-    category: 'scenes'
+    title: 'Радужное сердце',
+    description: 'Сердце, собранное из всех цветов радуги',
+    image: 'assets/art-heart.png',
+    category: 'fanart'
   },
   {
     id: 'art4',
-    title: 'Лиса-волшебница',
-    description: 'Фан-арт от Маши, 10 лет',
-    image: 'assets/gallery/fox-magician.jpg',
-    category: 'fanart'
-  },
-  {
-    id: 'art5',
-    title: 'Эскизы персонажей',
-    description: 'Первые наброски Лисы',
-    image: 'assets/gallery/fox-sketches.jpg',
-    category: 'sketches'
-  },
-  {
-    id: 'art6',
-    title: 'Друзья навсегда',
-    description: 'Акварель',
-    image: 'assets/gallery/friends.jpg',
+    title: 'Беззубика',
+    description: 'Лиса с золотым кристаллом и коварной улыбкой',
+    image: 'assets/art-teethless.png',
     category: 'characters'
   },
   {
-    id: 'art7',
-    title: 'Лесной концерт',
-    description: 'Сцена из 1 сезона',
-    image: 'assets/gallery/forest-concert.jpg',
-    category: 'scenes'
+    id: 'art5',
+    title: 'На глас',
+    description: 'Лиса поёт — на радуге',
+    image: 'assets/art-vowel.png',
+    category: 'characters'
   },
   {
-    id: 'art8',
-    title: 'Зимняя Лиса',
-    description: 'Фан-арт',
-    image: 'assets/gallery/winter-fox.jpg',
-    category: 'fanart'
+    id: 'art6',
+    title: 'Дрок Хорс',
+    description: 'Сказочный конь с рогами и огненными стрелами',
+    image: 'assets/art-horse.png',
+    category: 'characters'
   }
 ];
 
