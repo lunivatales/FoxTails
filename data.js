@@ -247,9 +247,16 @@ const galleryData = [
   },
   {
     id: 'art15',
-    title: 'Сим в гневе',
-    description: 'Сим висит на верёвке, платье горит огнём, а из рук вырывается хвост',
+    title: 'Сима в гневе',
+    description: 'Сима висит на верёвке, платье горит огнём, а из рук вырывается хвост',
     image: 'assets/art-sima-rage.jpg',
+    category: 'fanart'
+  },
+  {
+    id: 'art16',
+    title: 'В бой!!!',
+    description: 'Сима достаёт меч: жёлтая кофта, оранжевые штаны и рыжий хвост',
+    image: 'assets/art-sima-sword.jpg',
     category: 'fanart'
   }
 ];
