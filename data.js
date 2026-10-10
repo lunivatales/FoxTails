@@ -237,6 +237,13 @@ const galleryData = [
     description: 'Лена в бою: красная футболка с огнём, рога, жёлтые гольфы и хвост-стрела',
     image: 'assets/art-lena-battle.jpg',
     category: 'characters'
+  },
+  {
+    id: 'art14',
+    title: 'Очередной образ, но теперь Лисы',
+    description: 'Лиса в оранжевом комбинезоне, с тёмным плащом и косой вместо хвоста-вертушки',
+    image: 'assets/art-lisa-scythe.jpg',
+    category: 'characters'
   }
 ];
 
