@@ -115,6 +115,14 @@ body {
   line-height: 1.4;
 }
 
+.brand-art {
+  display: block;
+  height: 48px;
+  width: auto;
+  margin-top: 2px;
+  filter: drop-shadow(0 4px 10px rgba(255, 122, 26, 0.25));
+}
+
 .top-nav {
   display: flex;
   gap: 12px;
@@ -1300,6 +1308,10 @@ video {
 
   .tagline {
     font-size: 12px;
+  }
+
+  .brand-art {
+    height: 44px;
   }
 
   .top-nav {
