@@ -258,6 +258,13 @@ const galleryData = [
     description: 'Сима достаёт меч: жёлтая кофта, оранжевые штаны и рыжий хвост',
     image: 'assets/art-sima-sword.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art17',
+    title: 'МИЦО НЕТ!!!!',
+    description: 'Мицо и Доктор в темноте: золотой свет, огонь в руке и немного паники',
+    image: 'assets/art-mico-no.jpg',
+    category: 'fanart'
   }
 ];
 
