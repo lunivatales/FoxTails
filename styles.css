@@ -115,12 +115,11 @@ body {
   line-height: 1.4;
 }
 
-.brand-art {
+.brand-logo {
   display: block;
-  height: 48px;
+  height: 60px;
   width: auto;
-  margin-top: 2px;
-  filter: drop-shadow(0 4px 10px rgba(255, 122, 26, 0.25));
+  filter: drop-shadow(0 4px 8px rgba(255, 122, 26, 0.3));
 }
 
 .top-nav {
@@ -1310,8 +1309,8 @@ video {
     font-size: 12px;
   }
 
-  .brand-art {
-    height: 44px;
+  .brand-logo {
+    height: 52px;
   }
 
   .top-nav {
