@@ -188,6 +188,55 @@ const galleryData = [
     description: 'Сказочный конь с рогами и огненными стрелами',
     image: 'assets/art-horse.png',
     category: 'characters'
+  },
+  {
+    id: 'art7',
+    title: 'Лиса — портрет',
+    description: 'Рисунок фломастерами: Лиса с закрытыми глазами, улыбкой и двумя хвостиками',
+    image: 'assets/art-fox-portrait.jpg',
+    category: 'characters'
+  },
+  {
+    id: 'art8',
+    title: 'А вот и Сима',
+    description: 'Другой персонаж — Сима: рыжие волосы, камера на голове и длинный хвост. Автор — Simo4ki',
+    image: 'assets/art-fox-camera.jpg',
+    category: 'fanart'
+  },
+  {
+    id: 'art9',
+    title: 'А Мицо и фонарик не нужен',
+    description: 'Тёмный портрет с жёлтыми бликами, синими глазами и фиолетовым огоньком в руке',
+    image: 'assets/art-fox-dark.jpg',
+    category: 'fanart'
+  },
+  {
+    id: 'art10',
+    title: 'Это был последний раз, когда Лиса готовила блины',
+    description: 'Лиса жарит блины на сковородке под луной и сакурой, а Сима держит скалку',
+    image: 'assets/art-fox-pancakes.jpg',
+    category: 'scenes'
+  },
+  {
+    id: 'art11',
+    title: 'Боевой образ Милены',
+    description: 'Милена в боевом образе: рога, перепончатые крылья, длинный хвост и клинок в руке',
+    image: 'assets/art-milena-battle.jpg',
+    category: 'characters'
+  },
+  {
+    id: 'art12',
+    title: 'Как вам промежуточные этапы редизайна?',
+    description: 'Черновики персонажей: Лиса в худи, Мицо с рогами и крыльями, Милена на четвереньках и Заяц',
+    image: 'assets/art-redesign-stages.jpg',
+    category: 'characters'
+  },
+  {
+    id: 'art13',
+    title: 'Боевой образ Лены',
+    description: 'Лена в бою: красная футболка с огнём, рога, жёлтые гольфы и хвост-стрела',
+    image: 'assets/art-lena-battle.jpg',
+    category: 'characters'
   }
 ];
 
