@@ -307,6 +307,13 @@ const galleryData = [
     description: 'Мицо с уставшим лицом на фоне радужной фигуры и надписи «рандомный шип»',
     image: 'assets/art-and-so-always.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art25',
+    title: 'Эвушка кто ждёт?',
+    description: 'Эйвон в оранжевой шляпе и светлой одежде с красными ремешками смотрит вверх под голубым небом',
+    image: 'assets/art-ayvusha-waits.jpg',
+    category: 'fanart'
   }
 ];
 
