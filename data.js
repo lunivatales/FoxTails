@@ -296,9 +296,9 @@ const galleryData = [
   },
   {
     id: 'art23',
-    title: 'И так всегда',
-    description: 'Мицо с уставшим лицом на фоне радужной фигуры и надписи «рандомный шип»',
-    image: 'assets/art-and-so-always.jpg',
+    title: 'Эйвуша,',
+    description: 'Эйвон в красной рубашке и оранжевой шляпе с бантом, на фоне поля',
+    image: 'assets/art-ayvusha.jpg',
     category: 'fanart'
   }
 ];
