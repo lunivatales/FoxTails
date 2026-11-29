@@ -314,6 +314,13 @@ const galleryData = [
     description: 'Эйвон в оранжевой шляпе и светлой одежде с красными ремешками смотрит вверх под голубым небом',
     image: 'assets/art-ayvusha-waits.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art26',
+    title: 'Сима на урокках Магии',
+    description: 'Сима в чёрной ведьминой шляпе с магической палочкой среди звёзд и светящихся узоров',
+    image: 'assets/art-sima-magic.jpg',
+    category: 'fanart'
   }
 ];
 
