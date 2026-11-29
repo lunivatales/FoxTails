@@ -279,6 +279,20 @@ const galleryData = [
     description: 'Рисунок маркерами: Лиса в жёлтом худи с лисьими ушками, красными прядями и сердечком рядом',
     image: 'assets/art-wow.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art20',
+    title: 'Какой Эмиль красавец',
+    description: 'Портрет Эмиля: тёмно-фиолетовые волосы, голубые глаза и светлая футболка',
+    image: 'assets/art-emil.jpg',
+    category: 'characters'
+  },
+  {
+    id: 'art21',
+    title: 'Какой Эйвон красавец',
+    description: 'Портрет Эйвона: тёмно-фиолетовые волосы, голубые глаза и светлая футболка',
+    image: 'assets/art-avon.jpg',
+    category: 'characters'
   }
 ];
 
