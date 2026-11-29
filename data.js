@@ -265,6 +265,13 @@ const galleryData = [
     description: 'Мицо и Доктор в темноте: золотой свет, огонь в руке и немного паники',
     image: 'assets/art-mico-no.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art18',
+    title: 'Кто потерял?',
+    description: 'Светящийся флакон с двумя маленькими драконами — золотым и зелёным — на ночном фоне',
+    image: 'assets/art-who-lost.png',
+    category: 'fanart'
   }
 ];
 
