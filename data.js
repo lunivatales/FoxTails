@@ -272,6 +272,13 @@ const galleryData = [
     description: 'Светящийся флакон с двумя маленькими драконами — золотым и зелёным — на ночном фоне',
     image: 'assets/art-who-lost.png',
     category: 'fanart'
+  },
+  {
+    id: 'art19',
+    title: 'ВАУ!!!!!',
+    description: 'Рисунок маркерами: Лиса в жёлтом худи с лисьими ушками, красными прядями и сердечком рядом',
+    image: 'assets/art-wow.jpg',
+    category: 'fanart'
   }
 ];
 
