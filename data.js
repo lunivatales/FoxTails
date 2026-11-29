@@ -310,7 +310,7 @@ const galleryData = [
   },
   {
     id: 'art25',
-    title: 'Эвушка кто ждёт?',
+    title: 'Эйвушка кто ждёт?',
     description: 'Эйвон в оранжевой шляпе и светлой одежде с красными ремешками смотрит вверх под голубым небом',
     image: 'assets/art-ayvusha-waits.jpg',
     category: 'fanart'
