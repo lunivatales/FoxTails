@@ -281,18 +281,18 @@ const galleryData = [
     category: 'fanart'
   },
   {
-    id: 'art20',
-    title: 'Какой Эмиль красавец',
-    description: 'Портрет Эмиля: тёмно-фиолетовые волосы, голубые глаза и светлая футболка',
-    image: 'assets/art-emil.jpg',
-    category: 'characters'
-  },
-  {
     id: 'art21',
     title: 'Какой Эйвон красавец',
     description: 'Портрет Эйвона: тёмно-фиолетовые волосы, голубые глаза и светлая футболка',
     image: 'assets/art-avon.jpg',
     category: 'characters'
+  },
+  {
+    id: 'art22',
+    title: 'Зина, Копатыч и Бараш',
+    description: 'Трое друзей на летнем лугу: Зина с розовыми волосами, Копатыч в оранжевом и Бараш с красными волосами',
+    image: 'assets/art-zina-kopatych-barash.jpg',
+    category: 'fanart'
   }
 ];
 
