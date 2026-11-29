@@ -290,8 +290,15 @@ const galleryData = [
   {
     id: 'art22',
     title: 'Зина, Копатыч и Бараш',
-    description: 'Трое друзей на летнем лугу: Зина с розовыми волосами, Копатыч в оранжевом и Бараш с красными волосами',
+    description: 'Трое друзей на летнем лугу: Зина с красными волосами, Копатыч в оранжевом и Бараш с фиолетовыми волосами',
     image: 'assets/art-zina-kopatych-barash.jpg',
+    category: 'fanart'
+  },
+  {
+    id: 'art23',
+    title: 'И так всегда',
+    description: 'Мицо с уставшим лицом на фоне радужной фигуры и надписи «рандомный шип»',
+    image: 'assets/art-and-so-always.jpg',
     category: 'fanart'
   }
 ];
