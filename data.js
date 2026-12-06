@@ -321,6 +321,13 @@ const galleryData = [
     description: 'Сима в чёрной ведьминой шляпе с магической палочкой среди звёзд и светящихся узоров',
     image: 'assets/art-sima-magic.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art27',
+    title: 'Ты ничего не видел)))',
+    description: 'Фан-арт по мотивам мультсериала «Лиса»',
+    image: 'assets/art-you-saw-nothing.jpg',
+    category: 'fanart'
   }
 ];
 
