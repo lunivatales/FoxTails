@@ -23,21 +23,9 @@ const videoData = [
       },
       {
         id: 's1e2',
-        title: 'Серия 2. Лесной концерт',
-        description: 'Лиса собирает друзей, чтобы устроить самый громкий концерт в лесу.',
-        video: 'videos/season1/episode2.mp4',
-        cast: [
-          'Лиса — Марина К.',
-          'Белка — Саша М.',
-          'Медведь — Антон П.'
-        ],
-        thumbnail: 'assets/thumbnails/s1e2.jpg'
-      },
-      {
-        id: 's1e4',
-        title: 'Серия 4. Пилот',
+        title: 'Серия 2. Пилот',
         description: 'Пилотная серия мультсериала «Лиса».',
-        video: 'videos/season1/episode4.mp4',
+        video: 'videos/season1/episode2.mp4',
         cast: [
           'Лиса — Лена Г.',
           'Милена — Даша',
@@ -46,7 +34,7 @@ const videoData = [
           'Лена — Лена Т.',
           'Сима — Светослава М.'
         ],
-        thumbnail: 'assets/thumbnails/s1e4.jpg'
+        thumbnail: 'assets/thumbnails/s1e2.jpg'
       }
     ]
   },
