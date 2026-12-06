@@ -328,6 +328,13 @@ const galleryData = [
     description: 'Фан-арт по мотивам мультсериала «Лиса»',
     image: 'assets/art-you-saw-nothing.jpg',
     category: 'fanart'
+  },
+  {
+    id: 'art28',
+    title: 'Лена в Японии',
+    description: 'Лена на фоне японских мотивов',
+    image: 'assets/art-lena-japan.jpg',
+    category: 'fanart'
   }
 ];
 
