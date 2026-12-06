@@ -32,6 +32,21 @@ const videoData = [
           'Медведь — Антон П.'
         ],
         thumbnail: 'assets/thumbnails/s1e2.jpg'
+      },
+      {
+        id: 's1e4',
+        title: 'Серия 4. Пилот',
+        description: 'Пилотная серия мультсериала «Лиса».',
+        video: 'videos/season1/episode4.mp4',
+        cast: [
+          'Лиса — Лена Г.',
+          'Милена — Даша',
+          'Мицо — Василиса Б.',
+          'Старейшины — Мария В.',
+          'Лена — Лена Т.',
+          'Сима — Светослава М.'
+        ],
+        thumbnail: 'assets/thumbnails/s1e4.jpg'
       }
     ]
   },
